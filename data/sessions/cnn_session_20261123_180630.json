@@ -1,0 +1,25 @@
+{
+  "saved_at": "2026-11-23T18:06:30.052888",
+  "exercises": {
+    "bicep_curl": {
+      "exercise": "bicep_curl",
+      "completed_reps_current_set": 2,
+      "completed_sets": 3,
+      "target_reps_per_set": 12,
+      "target_sets": 3,
+      "invalid_reps": 14,
+      "duration_seconds": 222,
+      "active_seconds": 108
+    },
+    "squat": {
+      "exercise": "squat",
+      "completed_reps_current_set": 0,
+      "completed_sets": 0,
+      "target_reps_per_set": 12,
+      "target_sets": 3,
+      "invalid_reps": 7,
+      "duration_seconds": 222,
+      "active_seconds": 111
+    }
+  }
+}

@@ -1,0 +1,4 @@
+# Additive dependencies for the CNN exercise classifier
+torchvision
+Pillow
+PyQt6

@@ -1,0 +1,15 @@
+{
+  "saved_at": "2026-11-23T15:04:41.945442",
+  "exercises": {
+    "bicep_curl": {
+      "exercise": "bicep_curl",
+      "completed_reps_current_set": 3,
+      "completed_sets": 1,
+      "target_reps_per_set": 12,
+      "target_sets": 3,
+      "invalid_reps": 39,
+      "duration_seconds": 141,
+      "active_seconds": 122
+    }
+  }
+}
